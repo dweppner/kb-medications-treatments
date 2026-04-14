@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "name": "Medications & Treatments",
+  "files": [
+    {
+      "path": "adults/cardiovascular-meds/sources/2026-04-14-antihypertensives-overview.md",
+      "sha256": "6799025160af87ef49297cc2019aff287aa0eef06d3d3ae9ebec5cbdeaa258f9"
+    },
+    {
+      "path": "adults/cardiovascular-meds/sources/2026-04-14-blood-thinners-anticoagulants.md",
+      "sha256": "418c1cc5299d46b988eaae26796e4834e8af20dbfa39c84cb51ceffc567f49d1"
+    },
+    {
+      "path": "adults/cardiovascular-meds/sources/2026-04-14-cholesterol-medications.md",
+      "sha256": "d5ce2ff6e73ef7282b844c63723d65db799b991100e59b603b2876b86420e2b5"
+    },
+    {
+      "path": "adults/diabetes-meds/sources/2026-04-14-insulin-types.md",
+      "sha256": "0efce81fe4e7d0b3ed127c197de56654ba2847ac3e07829a8e8aee4d7e9f189d"
+    },
+    {
+      "path": "adults/diabetes-meds/sources/2026-04-14-metformin.md",
+      "sha256": "75b950684d77750974449352afed2bcf4b7349982f4b38ff75d87f4bc52f8426"
+    },
+    {
+      "path": "adults/diabetes-meds/sources/2026-04-14-sglt2-inhibitors.md",
+      "sha256": "b6b40d6cd42f7cf09c9efad8deab61f4e749c2e70817fbeee3dda07a09fe5f16"
+    },
+    {
+      "path": "adults/drug-classes/sources/2026-04-14-ace-inhibitors-arbs.md",
+      "sha256": "fcf2ffb99862cc18d623b19bf8d85ae36bc09b88c8cdd5a56fb1144746d3bcb5"
+    },
+    {
+      "path": "adults/drug-classes/sources/2026-04-14-antibiotics-overview.md",
+      "sha256": "fb1798bfd495df2511dbe3841f06c677013bad7bab9b75b1651f4e7fc7cde953"
+    },
+    {
+      "path": "adults/drug-classes/sources/2026-04-14-beta-blockers.md",
+      "sha256": "5494adcac079a2dc3ddac9fd0c52f7f1fc19b220cc653d141e3c6698158b099c"
+    },
+    {
+      "path": "adults/drug-classes/sources/2026-04-14-nsaids.md",
+      "sha256": "e346dac176b6fa49ece1e37a6bfa7cc8e7624cc783f138d84f7de90781562550"
+    },
+    {
+      "path": "adults/drug-classes/sources/2026-04-14-proton-pump-inhibitors.md",
+      "sha256": "451971b4b26105f5ea282213a23620c0776211b8822d85a58f240e6e2567b99b"
+    },
+    {
+      "path": "adults/drug-classes/sources/2026-04-14-statins.md",
+      "sha256": "1af0544dda85e8f3eafc5a95bb64c158c0ecc4d8b46d942534f0a9a54ea8ffe8"
+    },
+    {
+      "path": "adults/hormonal-therapies/sources/2026-04-14-corticosteroids.md",
+      "sha256": "13f8962583d2e21f7937793d101f63720edbc995694e2e5203d61c3668df7e5c"
+    },
+    {
+      "path": "adults/hormonal-therapies/sources/2026-04-14-thyroid-medications.md",
+      "sha256": "a7f61b937f6156d68e6dd8591760755c99a4b79e8e872d7fca344e03706a7aff"
+    },
+    {
+      "path": "adults/immunosuppressants/sources/2026-04-14-biologics-overview.md",
+      "sha256": "3e8ad419a738f1dc7d2c3d51f6c23661d19a2a910fbbe93c688e38d4269ef042"
+    },
+    {
+      "path": "adults/immunosuppressants/sources/2026-04-14-dmards-overview.md",
+      "sha256": "a849c45ec7514053a077a6f4bad03cc45196df8b536a67be1fb25cb3331adea4"
+    },
+    {
+      "path": "adults/mental-health-meds/sources/2026-04-14-benzodiazepines.md",
+      "sha256": "f90975437336455959ffe07211540c6bb6201b8b62e0df06da6350548bf21845"
+    },
+    {
+      "path": "adults/mental-health-meds/sources/2026-04-14-ssris-snris.md",
+      "sha256": "f92503b16d694b2fd97741fcf9514f779df49a874865b60fa7c95484799c00b3"
+    },
+    {
+      "path": "adults/mental-health-meds/sources/2026-04-14-stimulants-adhd.md",
+      "sha256": "843370ca59832bf08122507d08694a5b28b6339fada63737d4232faed85ee1cb"
+    },
+    {
+      "path": "adults/pain-management/sources/2026-04-14-acetaminophen-safety.md",
+      "sha256": "bdaf4522bf870b7ed9e7f0933af8a7757485b7c7eed71e0bf7c4900e891fbe27"
+    },
+    {
+      "path": "adults/pain-management/sources/2026-04-14-muscle-relaxants.md",
+      "sha256": "6a15008d3d8c4e5bb54f196cd460d249f0dd49f471e6593f6a94caad9a2d40eb"
+    },
+    {
+      "path": "adults/pain-management/sources/2026-04-14-opioids-overview.md",
+      "sha256": "51bc2f9e3402c7d31f5243d33caddb1cca5322764d52a416c1f3ce377a7a764e"
+    }
+  ]
+}
